@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/kyuraa-ship-it/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/rank.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 [![reward](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/kyuraa-ship-it/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/reward.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 
-"Burung Kertas Raka" — cerita pendek 987 karakter tentang anak yang menelan kata "maaf" menjadi burung-burung kertas, dan pengakuan yang akhirnya beterbangan di peron stasiun. Ditulis untuk dianimasikan: adegan konkret, satu klimaks visual, satu belokan di akhir.
+"Wayang yang Minta Pagi" — cerita pendek 985 karakter tentang wayang yang berhenti bertarung, melompat keluar dari layar, dan meminta sekali saja melihat pagi setelah tiga puluh tahun mati di adegan yang sama. Ditulis untuk dianimasikan: hook visual di kalimat pertama, beat fisik berlapis (teh menembus tangan bayangan, tubuh layang-layang ditiup kipas), klimaks bayangan raksasa saat fajar, dan akhir berwarna emas.
 
 ## Run it
 

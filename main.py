@@ -11,17 +11,17 @@ only white space) before it is written.
 import os
 import sys
 
-STORY = """Burung Kertas Raka
+STORY = """Wayang yang Minta Pagi
 
-Tiap Raka ingin bilang "maaf", kata itu jadi burung kertas kecil di tenggorokannya, dan ia menelannya. Bertahun-tahun begitu. Dadanya penuh burung kertas berdesakan; kalau berlari, dadanya berdesir seperti halaman buku.
+Malam itu, di tengah perang, Bayu berhenti bertarung. Ia menoleh ke lampu minyak, lalu melompat keluar dari layar.
 
-Pagi itu ia memecahkan vas biru Kakek—vas dari Nenek—lalu menyalahkan kucing. Kakek tidak marah. Ia menyapu pecahannya satu per satu, seperti menyapu sesuatu yang masih sakit.
+Tangan Pak Wira membeku, dua bilah bambu terangkat. Di lantai, Bayu hanya bayangan setipis kertas. Ia mencoba mengangkat cangkir teh—teh tumpah menembus tangannya. Kipas meniupnya berputar seperti layang-layang hingga menempel di tiang, tertawa tanpa suara.
 
-Malamnya Kakek berkemas; kereta pagi membawanya pindah ke kota Bibi. Raka tak tidur; ia mengambil sepotong pecahan vas dari sampah, lalu berlari menembus gang gelap.
+"Tiga puluh tahun aku mati di adegan yang sama," kata Bayu. "Sekali saja, biarkan aku melihat pagi."
 
-Di peron, kereta berdesis. Raka membuka mulutnya lebar-lebar—dan puluhan burung kertas beterbangan keluar. Satu hinggap di bahu Kakek, membawa pecahan vas biru di paruhnya.
+Pak Wira bisa menangkapnya. Ia justru mematikan lampu. Fajar menyentuh ujung genteng. Pak Wira mengangkat Bayu ke matahari terbit, dan bayangannya membesar—melintasi halaman, sawah, sampai kaki gunung. Bayu melambai. Desa melihat raksasa hitam itu tersenyum. Ketika matahari naik, bayangannya menyusut pulang ke tangan Pak Wira.
 
-Kakek tersenyum. Dari sakunya ia mengeluarkan burung kertas yang kuning dan lecek. "Kakek juga pernah menelan satu," katanya. "Punya Kakek untuk Nenekmu." Keduanya terbang berdampingan mengikuti kereta sampai hilang di tikungan."""
+Malam berikutnya perang dimulai lagi, tetapi Bayu tidak mati. Pak Wira mengecatnya emas; di akhir cerita, Bayu pulang membawa matahari kecil di tangannya."""
 
 
 def output_path() -> str:
