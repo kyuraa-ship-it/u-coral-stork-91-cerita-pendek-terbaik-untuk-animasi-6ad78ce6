@@ -13,15 +13,15 @@ import sys
 
 STORY = """Wayang yang Minta Pagi
 
-Malam itu, di tengah perang, Bayu berhenti bertarung. Ia menoleh ke lampu minyak, lalu melompat keluar dari layar.
+Malam itu, di tengah perang, Bayu berhenti bertarung. Pedang menusuknya; ia jatuh. Pak Wira mengangkatnya lagi. Pedang menusuk lagi—pose sama persis. Ia menoleh ke lampu, melompat keluar layar.
 
-Tangan Pak Wira membeku, dua bilah bambu terangkat. Di lantai, Bayu hanya bayangan setipis kertas. Ia mencoba mengangkat cangkir teh—teh tumpah menembus tangannya. Kipas meniupnya berputar seperti layang-layang hingga menempel di tiang, tertawa tanpa suara.
+Tangan Pak Wira membeku, bambu terangkat. Bayu bayangan setipis kertas. Ia meraih cangkir teh—teh menembus tangannya. Kipas meniupnya seperti layang-layang menempel di tiang, tertawa sunyi.
 
-"Tiga puluh tahun aku mati di adegan yang sama," kata Bayu. "Sekali saja, biarkan aku melihat pagi."
+"Sekali saja, biarkan aku melihat pagi."
 
-Pak Wira bisa menangkapnya. Ia justru mematikan lampu. Fajar menyentuh ujung genteng. Pak Wira mengangkat Bayu ke matahari terbit, dan bayangannya membesar—melintasi halaman, sawah, sampai kaki gunung. Bayu melambai. Desa melihat raksasa hitam itu tersenyum. Ketika matahari naik, bayangannya menyusut pulang ke tangan Pak Wira.
+Tangan Pak Wira meraih menangkap Bayu—berhenti, gemetar. Penonton bergumam menunggu adegan mati. Ia mematikan lampu; pertunjukan gagal tanpa akhir. Ia mengangkatnya ke matahari terbit—bayangannya membesar melintasi halaman, sawah, gunung. Raksasa hitam melambai, tersenyum. Matahari naik, bayangannya menyusut pulang—cahaya fajar tertinggal di tangannya.
 
-Malam berikutnya perang dimulai lagi, tetapi Bayu tidak mati. Pak Wira mengecatnya emas; di akhir cerita, Bayu pulang membawa matahari kecil di tangannya."""
+Esoknya perang lagi. Bayu jatuh—cahaya di tangannya menyala; ia bangkit. Pak Wira mengecat tangan itu emas agar cahayanya awet. Bayu pulang mengangkat matahari kecil di tangannya."""
 
 
 def output_path() -> str:
